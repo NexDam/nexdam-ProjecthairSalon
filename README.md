@@ -2,7 +2,7 @@
 
 Web application per la gestione di un salone di parrucchieri, realizzata in **HTML/CSS, JavaScript e PHP** con database **MySQL**.
 
-Progetto realizzato da **Nexdam Agency**.
+Progetto realizzato da **Nexdam**.
 
 ## Funzionalità
 
